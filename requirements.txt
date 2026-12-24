@@ -4,11 +4,11 @@ annotated-types==0.8.0
     # via pydantic
 anyio==4.16.0
     # via httpx
-apscheduler==3.11.3
+apscheduler==3.11.4
     # via python-telegram-bot
 attrs==26.1.0
     # via fluent-runtime
-babel==2.18.0
+babel==2.19.0
     # via fluent-runtime
 certifi==2026.11.20
     # via
@@ -26,9 +26,9 @@ httpcore==1.0.9
     # via
     #   httpx
     #   python-telegram-bot
-httpx==0.28.1
+httpx==0.29.0
     # via python-telegram-bot
-idna==3.20
+idna==3.22
     # via
     #   anyio
     #   httpx
@@ -44,9 +44,9 @@ pydantic==2.14.4
     #   pydantic-settings
 pydantic-core==2.50.5
     # via pydantic
-pydantic-settings==2.16.3
+pydantic-settings==2.16.4
     # via photobot (setup.py)
-pymongo==4.20.1
+pymongo==4.20.3
     # via motor
 python-dotenv==1.2.4
     # via pydantic-settings
@@ -54,9 +54,9 @@ python-telegram-bot==22.8
     # via photobot (setup.py)
 pytz==2026.6
     # via fluent-runtime
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via photobot (setup.py)
-tornado==6.6.1
+tornado==6.6.2
     # via photobot (setup.py)
 typing-extensions==4.16.0
     # via
